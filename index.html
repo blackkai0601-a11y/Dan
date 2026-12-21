@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-skin="teal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FCN 固定配息票據｜商品介紹</title>
+<meta name="claude:search" content="FCN 固定配息票據的客戶版商品介紹網頁。用台積電走勢圖與 KO、履約價、KI 三條線說明配息與到期結果，附三檔標的範例、優點與風險、自我檢核與專業投資人申購步驟。">
+<style>
+:root{color-scheme:light;
+--ko:#1f9d55;--k:#d98200;--ki:#d0342c;--kobg:#e9f6ee;--kibg:#fcecea;
+--s1:#2f6fde;--s2:#8a4fd6;--s3:#e0731b}
+[data-skin=teal]{--bg:#fbf8f5;--soft:#f3ede7;--card:#fff;--ink:#1a1817;--sub:#5f544f;--line:#e7ded6;--brand:#0d7680;--brand2:#0a5d65;--acc:#990f3d;--hero:#0d7680;--heroInk:#fff;--heroSub:#d6eeee;--r:18px}
+[data-skin=navy]{--bg:#f5f6f9;--soft:#eceff4;--card:#fff;--ink:#101c2e;--sub:#56637a;--line:#dce1e9;--brand:#13294b;--brand2:#0b1b33;--acc:#a8823f;--hero:linear-gradient(135deg,#13294b,#1e3d6b);--heroInk:#fff;--heroSub:#e7d6b5;--r:10px}
+[data-skin=mini]{--bg:#fff;--soft:#f5f5f7;--card:#fff;--ink:#1d1d1f;--sub:#6e6e73;--line:#e5e5ea;--brand:#1d1d1f;--brand2:#000;--acc:#0a66d8;--hero:#f5f5f7;--heroInk:#1d1d1f;--heroSub:#6e6e73;--r:22px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.25;font-weight:900;margin:10px 0 12px;text-wrap:balance}
+h2{font-size:clamp(22px,3.4vw,27px);line-height:1.35;margin:0 0 8px;font-weight:800;text-wrap:balance}
+h3{font-size:18px;margin:0 0 4px;font-weight:700;line-height:1.45}
+p{margin:8px 0}
+.lead{font-size:18px;color:var(--sub);margin:0}
+.fine{font-size:13.5px;color:var(--sub);line-height:1.65}
+.ko{color:var(--ko)}.k{color:var(--k)}.ki{color:var(--ki)}.up{color:var(--ko)}.down{color:var(--ki)}
+/* hero */
+.hero{background:var(--hero);color:var(--heroInk);padding:28px 0 40px}
+.brandrow{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.04em}
+.brandrow svg{width:44px;height:44px;flex:none}
+.brandrow small{display:block;font-size:12px;font-weight:600;letter-spacing:.18em;opacity:.8}
+.hero .lead{color:var(--heroSub);font-size:clamp(17px,2.4vw,19px)}
+.hero h1 em{font-style:normal;color:var(--heroSub)}
+[data-skin=mini] .hero h1 em{color:var(--acc)}
+.pills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}
+.pills div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:var(--r);padding:12px 14px}
+[data-skin=mini] .pills div{background:#fff;border-color:var(--line)}
+.pills b{display:block;font-size:17px}.pills span{font-size:14px;color:var(--heroSub);line-height:1.5;display:block}
+@media(max-width:640px){.pills{grid-template-columns:1fr}}
+/* nav */
+nav.toc{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.toc .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav.toc a{flex:none;display:flex;align-items:center;gap:7px;text-decoration:none;color:var(--sub);font-size:15px;padding:12px 10px;min-height:48px;border-bottom:3px solid transparent;white-space:nowrap}
+nav.toc a b{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--line);color:var(--ink);font-size:12.5px}
+nav.toc a.on{color:var(--ink);font-weight:700;border-color:var(--brand)}
+nav.toc a.on b{background:var(--brand);color:#fff}
+/* sections */
+section{padding:48px 0}section.soft{background:var(--soft)}
+.chap{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.12em;color:var(--brand);margin-bottom:2px}
+[data-skin=navy] .chap{color:var(--acc)}
+[data-skin=mini] .chap{color:var(--acc)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+[data-skin=mini] .box{border-color:transparent;box-shadow:0 2px 14px rgba(0,0,0,.06)}
+.terms{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0 0}
+.terms div{background:var(--card);border:1px solid var(--line);border-radius:calc(var(--r) - 4px);padding:12px 14px}
+section.soft .terms div{background:var(--card)}
+.terms span{display:block;font-size:13.5px;color:var(--sub);line-height:1.4}
+.terms b{font-size:clamp(19px,2.6vw,24px);font-weight:800;white-space:nowrap}
+@media(max-width:640px){.terms{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.seg{display:flex;background:var(--soft);border-radius:calc(var(--r) - 4px);padding:4px;gap:4px;margin:18px 0 12px;flex-wrap:wrap}
+section.soft .seg{background:var(--line)}
+.seg button{flex:1 1 150px;font:inherit;font-size:15px;border:0;background:transparent;color:var(--sub);border-radius:calc(var(--r) - 7px);padding:10px 8px;cursor:pointer;min-height:44px;line-height:1.4}
+.seg button[aria-selected=true]{background:var(--card);color:var(--ink);font-weight:700;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--s1);outline-offset:2px}
+.fig{position:relative;height:350px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig.sm{height:260px}
+@media(max-width:600px){.fig{height:290px}.fig.sm{height:230px}}
+.ax{font-size:12px;fill:var(--sub)}.lv{font-size:12.5px;font-weight:700;paint-order:stroke;stroke:var(--card);stroke-width:5px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--sub);margin:6px 0 0}
+.legend i{display:inline-block;width:18px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.result{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;margin-top:14px;padding:16px 18px;border-radius:calc(var(--r) - 4px);background:var(--soft)}
+.result.good{background:var(--kobg)}.result.bad{background:var(--kibg)}
+.result p{margin:0;font-size:16px}
+.result .num{font-size:clamp(23px,3.4vw,30px);font-weight:800;white-space:nowrap;text-align:right;line-height:1.2}
+.result .num small{display:block;font-size:13px;font-weight:500;color:var(--sub)}
+@media(max-width:600px){.result{grid-template-columns:1fr}.result .num{text-align:left}}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px}
+@media(max-width:760px){.three,.two{grid-template-columns:1fr}}
+.rule{border-top:5px solid var(--c)}
+.rule h3{color:var(--c)}.rule .v{font-size:22px;font-weight:800;margin:2px 0 4px}
+.rule p{font-size:16px;margin:4px 0}
+.callout{margin-top:20px;padding:16px 18px;border-left:5px solid var(--brand);background:var(--card);border-radius:0 calc(var(--r) - 4px) calc(var(--r) - 4px) 0}
+[data-skin=navy] .callout{border-color:var(--acc)}
+.banner{display:flex;gap:12px;align-items:flex-start;margin:4px 0 18px;padding:14px 16px;border-radius:calc(var(--r) - 4px);background:#fff6e0;border:1px solid #f1d38a;color:#5a4300;font-size:15.5px;line-height:1.6}
+.banner b{color:#3d2d00}.banner .ic{flex:none;font-weight:900;background:#d98200;color:#fff;border-radius:6px;padding:1px 8px;font-size:13.5px;margin-top:2px}
+.gloss{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}
+@media(max-width:640px){.gloss{grid-template-columns:1fr}}
+.gloss .box{padding:16px 18px}.gloss h3{font-size:16.5px}.gloss p{font-size:15.5px;margin:2px 0 0;color:var(--sub)}
+.gloss h3 i{font-style:normal;font-size:13px;font-weight:600;color:var(--sub);margin-left:6px}
+.cards{display:grid;gap:10px;margin-top:10px}
+.card{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:start;background:var(--card);border-radius:calc(var(--r) - 4px);padding:14px 16px;border:1px solid var(--line)}
+.card .dot{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:900;font-size:17px}
+.card h3{font-size:16.5px;margin:0}.card p{font-size:15.5px;margin:2px 0 0;color:var(--sub)}
+.pro .dot{background:var(--ko)}.con .dot{background:var(--ki)}
+.colh{font-size:18px;font-weight:800;margin:0;display:flex;align-items:center;gap:8px}
+.slider{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;margin-top:12px;font-size:15px}
+input[type=range]{width:100%;accent-color:var(--brand);height:32px}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.cmp div{background:var(--soft);border-radius:12px;padding:10px 14px}.cmp span{font-size:13.5px;color:var(--sub);display:block}.cmp b{font-size:24px}
+.key{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px;align-items:center}
+@media(max-width:760px){.key{grid-template-columns:1fr}}
+.key .ans{background:var(--soft);border-radius:10px;padding:8px 12px;font-size:15.5px}
+ul.chk{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
+ul.chk label{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:16px}
+ul.chk input{width:22px;height:22px;margin-top:3px;accent-color:var(--brand);flex:none}
+details{border-bottom:1px solid var(--line);padding:14px 2px}
+summary{font-weight:700;cursor:pointer;list-style-position:outside}
+details p{color:var(--sub);font-size:16px}
+.road{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;counter-reset:s}
+@media(max-width:700px){.road{grid-template-columns:1fr}}
+.road li{background:var(--card);border:1px solid var(--line);border-radius:calc(var(--r) - 4px);padding:14px 16px;display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;align-items:start}
+.road li::before{counter-increment:s;content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800}
+.road li:last-child{border-color:var(--ko);background:var(--kobg)}.road li:last-child::before{background:var(--ko)}
+.road b{display:block;font-size:16.5px;line-height:1.45}.road span{font-size:14.5px;color:var(--sub)}
+.or{list-style:none;padding:0;margin:8px 0;display:grid;gap:6px}
+.or li{background:var(--soft);border-radius:10px;padding:8px 12px;font-size:15.5px}
+.big{font-size:30px;font-weight:900;color:var(--brand)}
+.btn{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--brand);color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:12px 24px;min-height:46px}
+footer{padding:28px 0 48px;border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{nav.toc{display:none}section{break-inside:avoid}}
+</style>
+</head>
+<body>
+
+<header class="hero"><div class="wrap">
+ <div class="brandrow">
+  <svg viewBox="0 0 128 128" aria-hidden="true"><rect x="4" y="4" width="120" height="120" rx="26" fill="#0d7680" stroke="#fff" stroke-width="4"/><path d="M20 86H108" stroke="#fff" stroke-width="7" stroke-linecap="round"/><circle cx="36" cy="86" r="8" fill="#ffe3dc" stroke="#990f3d" stroke-width="4.5"/><circle cx="64" cy="86" r="8" fill="#ffe3dc" stroke="#990f3d" stroke-width="4.5"/><circle cx="92" cy="86" r="8" fill="#ffe3dc" stroke="#990f3d" stroke-width="4.5"/><text x="64" y="62" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="38" fill="#fff">FCN</text></svg>
+  <div>FCN 商品介紹<small>FIXED COUPON NOTE</small></div>
+ </div>
+ <h1>FCN 固定配息票據<br><em>每月領固定利息，到期拿回現金或股票</em></h1>
+ <p class="lead">FCN 是一種連結股票的結構型商品。你每個月領一筆固定的利息；到期時看連結股票的價格，決定拿回本金，還是用事先約定的價格接股票。</p>
+ <div class="pills">
+  <div><b>① 利息固定</b><span>不論股價漲跌，每月照約定利率領息，直到提前出場或到期。</span></div>
+  <div><b>② 漲夠了提前出場</b><span>股價回到 KO 線，商品提前結束，本金還給你。</span></div>
+  <div><b>③ 跌太深要接股票</b><span>到期跌破 KI 線，就用履約價買進股票。</span></div>
+ </div>
+</div></header>
+
+<nav class="toc" aria-label="章節"><div class="wrap">
+ <a href="#p1"><b>1</b>認識 FCN</a>
+ <a href="#p2"><b>2</b>範例：連結三檔</a>
+ <a href="#p3"><b>3</b>優點與風險</a>
+ <a href="#p4"><b>4</b>誰可以買</a>
+</div></nav>
+
+<!-- ============ 1 ============ -->
+<section id="p1"><div class="wrap">
+ <span class="chap">第 1 部分</span>
+ <h2>用一檔台積電，看懂 FCN</h2>
+ <p class="lead">先用最簡單的情況說明：只連結一檔股票。示意條件：年息 12%（每月 1%）、天期 6 個月、KO 100%、履約價 80%、KI 70%。三條線的位置整份介紹都一樣。</p>
+ <div class="terms">
+  <div><span>連結標的</span><b>台積電 ADR</b></div>
+  <div><span>年化票息（示意）</span><b>12%</b></div>
+  <div><span>天期</span><b>6 個月</b></div>
+  <div><span>期初價</span><b>$406.13</b></div>
+ </div>
+
+ <div class="three">
+  <div class="box rule" style="--c:var(--ko)"><h3>KO 線｜提前出場</h3><div class="v">100%　$406.13</div><p>第 1 個月後，只要某天收盤 ≥ KO 線，商品<b>提前結束</b>：拿回 100% 本金，加上到當月為止的利息。</p></div>
+  <div class="box rule" style="--c:var(--k)"><h3>履約價｜接股價格</h3><div class="v">80%　$324.90</div><p>如果要接股票，就是用<b>這個價格</b>買進。可接股數＝本金 ÷ 履約價。</p></div>
+  <div class="box rule" style="--c:var(--ki)"><h3>KI 線｜到期才看</h3><div class="v">70%　$284.29</div><p>只看<b>到期日</b>收盤：在線之上（含）拿回本金；跌到線之下，就用履約價接股票。</p></div>
+ </div>
+</div></section>
+
+<section class="soft"><div class="wrap">
+ <h2>看圖：股價最後落在哪裡，結果就不同</h2>
+ <div class="seg" role="tablist" id="p1-tabs"></div>
+ <div class="box">
+  <div class="fig"><svg id="p1-sv" role="img" aria-label="台積電股價示意走勢與 KO、履約價、KI 三條線"></svg></div>
+  <div class="legend"><span><i style="background:var(--s1)"></i>台積電股價（示意）</span><span><i style="background:var(--ko)"></i>KO 線</span><span><i style="background:var(--k)"></i>履約價</span><span><i style="background:var(--ki)"></i>KI 線（只看到期日）</span></div>
+  <div class="result" id="p1-res"><p id="p1-txt"></p><div class="num" id="p1-num"></div></div>
+ </div>
+ <p class="fine">以投資 10 萬美元計算，未計費用、稅與匯率。三個情境皆為示意，並非預測。</p>
+ <div class="callout"><b>一句話記住：</b>FCN 的高利息，是因為你答應「如果到期股價跌太深，就用履約價買進股票」。</div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>名詞小卡</h2>
+ <div class="gloss">
+  <div class="box"><h3>票息<i>Coupon</i></h3><p>以年利率表示，按月發放。例如年息 12%、本金 10 萬美元，每月 1,000 美元，6 個月共 6,000 美元。</p></div>
+  <div class="box"><h3>期初價<i>Initial Price</i></h3><p>成交日（期初觀察日）的收盤價。KO、履約價、KI 都是期初價的百分比。</p></div>
+  <div class="box"><h3>KO 提前出場<i>Knock-Out</i></h3><p>通常第 1 個月不觀察（至少領 1 個月利息），之後每天看收盤；達標就提前結束、還本。</p></div>
+  <div class="box"><h3>記憶式 KO<i>Memory KO</i></h3><p>連結多檔時，每檔只要曾經碰到 KO 線就被「記住」；所有標的都被記住，商品即提前結束，不必同一天達標。</p></div>
+  <div class="box"><h3>履約價<i>Strike</i></h3><p>接股票時的買進價格。接股數＝本金 ÷ 履約價，不足一股的部分通常以現金給付。</p></div>
+  <div class="box"><h3>KI 下限<i>Knock-In</i></h3><p>本介紹的 KI 只看到期日（歐式）。有些商品期間每天都看（美式），保護較少，申購前務必確認。</p></div>
+ </div>
+ <a class="btn" href="#p2">下一步：連結三檔股票怎麼看 →</a>
+</div></section>
+
+<!-- ============ 2 ============ -->
+<section id="p2" class="soft"><div class="wrap">
+ <span class="chap">第 2 部分</span>
+ <h2>範例：連結三檔股票，只看最差的那一檔</h2>
+ <div class="banner"><span class="ic">範例</span><div><b>這一部分是說明用的範例，不是本期主打商品。</b>標的與條件只用來示範規則；實際可申購的商品與條件，以當期報價與產品說明書為準。</div></div>
+ <p class="lead">規則和台積電一樣，只是換成三檔股票：到期時看<b>表現最差</b>的那一檔（跌最多的）落在哪裡。</p>
+ <div class="terms" id="p2-terms"></div>
+ <p class="fine">範例標的：台積電、輝達、美光（AI 半導體）。三條線位置和第 1 部分相同（KO 100%、履約價 80%、KI 70%），只有年息和天期不同。</p>
+
+ <div class="seg" role="tablist" id="p2-tabs"></div>
+ <div class="box">
+  <div class="fig"><svg id="p2-sv" role="img" aria-label="三檔股價相對期初價的示意走勢與三條關鍵線"></svg></div>
+  <div class="legend" id="p2-leg"></div>
+  <div class="result" id="p2-res"><p id="p2-txt"></p><div class="num" id="p2-num"></div></div>
+ </div>
+ <p class="fine">走勢為示意情境，並非預測。以投資 10 萬美元計，未計費用、稅與匯率。</p>
+</div></section>
+
+<section><div class="wrap">
+ <h2>連結多檔，要多注意這三點</h2>
+ <div class="three">
+  <div class="box"><h3>只看最差的一檔</h3><p>三檔中只要有一檔到期跌破 KI，就要用履約價接下<b>那一檔</b>。標的越多，碰到「最差」的機會越高。</p></div>
+  <div class="box"><h3>同產業常一起跌</h3><p>範例三檔都在 AI 供應鏈上，利空時常同一天下跌，分散效果有限。</p></div>
+  <div class="box"><h3>利息高＝風險高</h3><p>票息越高，通常代表標的波動越大、或 KI 離履約價越近。不要只比利息。</p></div>
+ </div>
+ <a class="btn" href="#p3">下一步：優點與風險 →</a>
+</div></section>
+
+<!-- ============ 3 ============ -->
+<section id="p3" class="soft"><div class="wrap">
+ <span class="chap">第 3 部分</span>
+ <h2>FCN 和直接買股票，差在哪？</h2>
+ <p class="lead">用第 2 部分的範例（台積電、輝達、美光）來看：拉動滑桿，看到期時最差那一檔的股價不同，兩者報酬差多少。</p>
+ <div class="box" style="margin-top:16px">
+  <div class="fig"><svg id="p3-pay" role="img" aria-label="FCN 與直接買股票的到期報酬對照"></svg></div>
+  <div class="legend"><span><i style="background:var(--brand);height:5px"></i>FCN 報酬</span><span><i style="background:var(--sub)"></i>直接買股票（期初價買進）</span></div>
+  <div class="slider"><span>到期股價</span><input type="range" id="p3-px" min="40" max="125" value="85" aria-label="到期股價（期初價的百分比）"><b id="p3-pv">85%</b></div>
+  <div class="cmp"><div><span>FCN</span><b id="p3-pf"></b></div><div><span>直接買股票</span><b id="p3-ps"></b></div></div>
+  <p id="p3-pw" style="font-size:16px;margin-top:12px"></p>
+ </div>
+ <p class="fine">條件與第 2 部分範例相同：年息 26%、天期 4 個月（利息合計約 9%）、履約價 80%、KI 70%，假設期間未提前出場；報酬四捨五入到整數。未計費用、稅與匯率；股票報酬未含股利。實際上股價漲到 KO 線時，FCN 會提前結束。</p>
+</div></section>
+
+<section><div class="wrap">
+ <div class="two">
+  <div>
+   <p class="colh"><span class="up">●</span>優點</p>
+   <div class="cards">
+    <div class="card pro"><span class="dot">✓</span><div><h3>每月固定領息</h3><p>票息通常明顯高於定存；股價盤整、小跌時也有收入。</p></div></div>
+    <div class="card pro"><span class="dot">✓</span><div><h3>有下跌緩衝</h3><p>到期只要最差那一檔守在 KI 之上，例如 KI 70%，跌 30% 以內都拿回全部本金。</p></div></div>
+    <div class="card pro"><span class="dot">✓</span><div><h3>期間跌破不算（歐式 KI）</h3><p>KI 只看到期日，期間大跌還有時間等回升。</p></div></div>
+    <div class="card pro"><span class="dot">✓</span><div><h3>接股成本較低</h3><p>就算接股票，也是用履約價（例如期初價的 80%）買進，比期初直接買股票便宜。</p></div></div>
+    <div class="card pro"><span class="dot">✓</span><div><h3>海外所得，額度內利息實拿</h3><p>境外發行的 FCN，利息屬海外所得。全戶一年海外所得未滿 100 萬元不必計入；超過時併入基本所得額，扣除 750 萬元免稅額後才課稅。</p></div></div>
+   </div>
+  </div>
+  <div>
+   <p class="colh"><span class="down">●</span>風險</p>
+   <div class="cards">
+    <div class="card con"><span class="dot">!</span><div><h3>不保本，跌破 KI 有「懸崖」</h3><p>到期只差一點，結果就從賺利息變成虧損（以第 2 部分範例計算：到期 70% 是約 +9%，69% 就變成約 −5%）。最差可能損失大部分本金。</p></div></div>
+    <div class="card con"><span class="dot">!</span><div><h3>獲利有上限</h3><p>最多只賺到利息；股價大漲，好處與你無關。</p></div></div>
+    <div class="card con"><span class="dot">!</span><div><h3>只看最差的一檔</h3><p>連結多檔時，任何一檔出事，都可能要接股票。</p></div></div>
+    <div class="card con"><span class="dot">!</span><div><h3>發行機構信用風險</h3><p>FCN 是發行機構的債務；發行機構違約時，可能拿不回本金和利息。</p></div></div>
+    <div class="card con"><span class="dot">!</span><div><h3>匯率、流動性、再投資</h3><p>美元計價有匯差；中途贖回價格依市場決定，通常低於本金；提前出場後，可能找不到一樣高利息的商品。</p></div></div>
+   </div>
+  </div>
+ </div>
+ <p class="fine" style="margin-top:14px">稅務說明依所得基本稅額條例，門檻以當年度公告為準；實際稅負依個人與全戶所得狀況而定，請洽稅務專業人士。</p>
+</div></section>
+
+<section class="soft"><div class="wrap">
+ <h2>真實行情：六個例子</h2>
+ <p class="lead">以下都是真實收盤價，套用同一組三條線（KO 100%、履約價 80%、KI 70%），看看實際會發生什麼事。</p>
+ <div id="real"></div>
+ <p class="fine">真實收盤價，資料期間 2026-10-01 至 2026-12-18。期初日為說明用的假設，並非實際商品；KO 第 1 個月不觀察。</p>
+</div></section>
+
+<section><div class="wrap">
+ <h2>自我檢核：以下都打勾，再考慮 FCN</h2>
+ <ul class="chk" id="p3-chk"></ul>
+ <div class="result" id="p3-res"><p id="p3-rt"></p><div class="num" id="p3-rn"></div></div>
+ <h2 style="margin-top:36px">常見問題</h2>
+ <div id="p3-faq"></div>
+ <a class="btn" href="#p4">下一步：誰可以買 FCN →</a>
+</div></section>
+
+<!-- ============ 4 ============ -->
+<section id="p4" class="soft"><div class="wrap">
+ <span class="chap">第 4 部分</span>
+ <h2>誰可以買？六個步驟，成為專業投資人</h2>
+ <p class="lead">FCN 屬於不保本的境外結構型商品，依規定只能賣給「專業投資人」。</p>
+ <ol class="road">
+  <li><div><b>開立國泰世華銀行台外幣帳戶</b><span>用來扣款、收美元利息</span></div></li>
+  <li><div><b>開立國泰證券帳戶</b><span>透過證券帳戶申購 FCN</span></div></li>
+  <li><div><b>專業知識與投資經驗認證</b><span>填寫問卷＋符合交易經驗</span></div></li>
+  <li><div><b>財力門檻驗證</b><span>財力試算達新臺幣 3,000 萬元</span></div></li>
+  <li><div><b>成為專業投資人</b><span>簽署同意事項，審核通過</span></div></li>
+  <li><div><b>可以申購 FCN</b><span>詢價、下單、每月領息</span></div></li>
+ </ol>
+ <div class="two">
+  <div class="box"><h3>步驟 3：交易經驗，符合任一項即可</h3>
+   <ul class="or">
+    <li>任<b>兩類</b>衍生性金融商品有「買進」紀錄，合計達 <b>2 筆</b></li>
+    <li>任<b>一類</b>衍生性金融商品有「賣出」或「到期／提解／提前到期」紀錄達 <b>1 筆</b></li>
+    <li>認購（售）權證或期交所選擇權，買進或賣出至少 <b>10 筆</b></li>
+   </ul>
+   <p class="fine">衍生性金融商品包括期貨、權證、可轉（交）換公司債、結構型商品、境外結構型商品等。</p>
+  </div>
+  <div class="box"><h3>步驟 4：財力門檻</h3>
+   <p>財力試算後達</p><div class="big">新臺幣 3,000 萬元</div>
+   <p class="fine">可提供不動產資力證明、存款證明、最近一期對帳單或其他財力證明；在國泰證券的庫存部位與交易紀錄也可列入評估。</p>
+  </div>
+ </div>
+ <details><summary>成為專業投資人後，要知道的事</summary><p>專業投資人不適用一般投資人的部分保護（例如審閱期）；日後可依規定書面申請撤銷身分；財力與交易經驗會定期重新審核。</p></details>
+</div></section>
+
+<footer><div class="wrap">
+ <p class="fine">本頁為一般性商品說明，所有條件與走勢均為教學示意或歷史資料，並非實際報價，也不代表未來表現；不構成投資建議或適合度評估。FCN 不保本，投資有風險，最大可能損失全部本金。實際商品條件、費用與風險，以發行機構報價、產品說明書及國泰世華銀行、國泰證券規定為準。資格依據：《境外結構型商品管理規則》。</p>
+</div></footer>
+
+<script>
+window.fcnChart=function(sv,o,anim){
+ const W=sv.clientWidth,H=sv.clientHeight;if(!W)return;
+ const n=o.lab.length,narrow=W<480,G=narrow?10:W<700?100:130,L=W<560?42:54,R=W-G,T=16,B=H-30;
+ const X=i=>L+i*(R-L)/(n-1),Y=v=>T+(o.hi-Math.max(o.lo,Math.min(o.hi,v)))/(o.hi-o.lo)*(B-T),f=o.fmt||(v=>v+'%');
+ let s='';
+ (o.ticks||[]).forEach(v=>s+=`<line x1="${L}" x2="${R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text class="ax" x="${L-8}" y="${Y(v)+4}" text-anchor="end">${f(v)}</text>`);
+ if(o.koShade!=null){const xk=X(o.koFrom||1);s+=`<rect x="${xk}" y="${T}" width="${R-xk}" height="${Y(o.koShade)-T}" fill="var(--kobg)"/>`+(narrow?'':`<text class="ax" x="${xk+8}" y="${T+16}">第 1 個月後，每天看是否碰到 KO</text>`)}
+ if(o.after){const xa=X(o.after.i);s+=`<rect x="${xa}" y="${T}" width="${R-xa}" height="${B-T}" fill="var(--soft)" opacity=".95"/><text class="ax" x="${(xa+R)/2}" y="${T+(o.koShade!=null?40:18)}" text-anchor="middle">${o.after.t}</text>`}
+ if(o.lock){const xl=X(o.lock);s+=`<rect x="${L}" y="${T}" width="${xl-L}" height="${B-T}" fill="var(--soft)"/><text class="ax" x="${(L+xl)/2}" y="${T+14}" text-anchor="middle">第 1 個月不看 KO</text>`}
+ const lki=o.lv.find(l=>l[3]==='ki');if(lki)s+=`<rect x="${L}" y="${Y(lki[0])}" width="${R-L}" height="${B-Y(lki[0])}" fill="var(--kibg)"/>`;
+ o.lv.forEach(([v,c,t])=>s+=`<line x1="${L}" x2="${R}" y1="${Y(v)}" y2="${Y(v)}" stroke="${c}" stroke-width="2" stroke-dasharray="6 5"/><text class="lv" x="${narrow?R:R+8}" y="${narrow?Y(v)-7:Y(v)+5}" text-anchor="${narrow?'end':'start'}" fill="${c}">${t}</text>`);
+ const step=Math.max(1,Math.ceil(n/(narrow?4:7))),few=o.lab.filter(Boolean).length<=8;
+ o.lab.forEach((t,i)=>{if(t&&(few||i%step===0||i===n-1))s+=`<text class="ax" x="${X(i)}" y="${H-8}" text-anchor="${i===0?'start':i===n-1?'end':'middle'}">${t}</text>`});
+ o.series.forEach(r=>s+=`<polyline class="ln" fill="none" stroke="${r.c}" stroke-width="${r.w||2.5}" stroke-linejoin="round" stroke-linecap="round" opacity="${r.op||1}" points="${r.d.map((v,i)=>X(i)+','+Y(v)).join(' ')}"/>`);
+ (o.marks||[]).forEach(m=>{const x=X(m.i),y=Y(m.v),rt=m.i>n*.78;s+=`<circle cx="${x}" cy="${y}" r="8" fill="var(--card)" stroke="${m.c}" stroke-width="3.5"/><text class="lv" x="${rt?x-12:x}" y="${y+(m.below?26:-14)}" text-anchor="${rt?'end':'middle'}" fill="${m.c}">${m.t}</text>`});
+ [o.mark,o.end].forEach(m=>{if(!m)return;const x=X(m.i),y=Y(m.v),left=m.i>n*.6;
+  s+=`<circle cx="${x}" cy="${y}" r="${m.hollow?6:7}" fill="${m.hollow?'var(--card)':m.c}" stroke="${m.c}" stroke-width="3"/><text class="lv" x="${x+(left?-12:12)}" y="${y+(m.below?24:-12)}" text-anchor="${left?'end':'start'}" fill="${m.c}">${m.t}</text>`});
+ sv.innerHTML=s;
+ if(anim&&!matchMedia('(prefers-reduced-motion:reduce)').matches)sv.querySelectorAll('.ln').forEach(p=>{const l=p.getTotalLength();p.style.strokeDasharray=l;p.style.strokeDashoffset=l;requestAnimationFrame(()=>requestAnimationFrame(()=>{p.style.transition='stroke-dashoffset 1.3s ease';p.style.strokeDashoffset=0}))});
+};
+const q=id=>document.getElementById(id);
+const usd=v=>(v<0?'−':'+')+Math.abs(Math.round(v/100)*100).toLocaleString('en-US')+' 美元';
+function tabs(el,labels,cb){el.innerHTML=labels.map((t,i)=>`<button role="tab" data-i="${i}" aria-selected="${i===0}">${t}</button>`).join('');
+ el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x===b));cb(+b.dataset.i)})}
+
+/* ---------- Part 1 ---------- */
+{
+const S0=406.13,K=S0*.8,KI=S0*.7,P=100000,C=.12,pct=a=>a.map(v=>v*S0/100);
+const ML=Array.from({length:25},(_,i)=>i%4?'':i?i/4+' 個月':'期初');
+const SC=[
+{b:'① 漲回 KO：提前出場',d:pct([100,98,95,92,89,87,88,90,92,93,95,96,97,98,98,99,101.5]),after:{i:16,t:'商品已提前結束'},
+ mark:{i:5,v:87*S0/100,c:'var(--sub)',t:'先跌到 $353',hollow:true,below:true},end:{i:16,v:101.5*S0/100,c:'var(--ko)',t:'第 4 個月碰到 KO'},
+ txt:'台積電先跌到 $353（87%），之後回升，第 4 個月收在 $412，碰到 KO 線，商品提前結束。拿回 10 萬美元本金，加上 4 個月利息（每月 1,000 美元）。',v:4000},
+{b:'② 到期在 KI 之上：拿回本金',d:pct([100,97,94,91,88,85,82,79,76,73,70,67,65,64,66,68,70,72,73,74,75,75,76,76,76]),
+ mark:{i:13,v:64*S0/100,c:'var(--ki)',t:'期間跌破不算',hollow:true,below:true},end:{i:24,v:76*S0/100,c:'var(--ko)',t:'到期 76%，在 KI 之上'},
+ txt:'期間曾跌到 64%、跌破 KI 線，但 KI 只看到期日。到期收 $309（76%），雖然低於履約價，但仍在 KI 之上：拿回全部本金，加上 6 個月利息。',v:6000},
+{b:'③ 到期跌破 KI：接股票',d:pct([100,98,96,94,92,90,88,86,84,82,80,79,78,77,76,75,73,72,71,70,69,68,66,65,64]),
+ end:{i:24,v:64*S0/100,c:'var(--ki)',t:'到期 64%，跌破 KI',below:true},
+ txt:'到期收 $260（64%），跌破 KI 線。你用履約價 $325 接到約 307 股台積電（10 萬 ÷ 324.90），市值約 8 萬美元，虧 2 萬；加上 6 個月利息 6,000 美元，合計虧損約 14,000 美元。',v:-14000}];
+let cur=0;const sv=q('p1-sv');
+function draw(a){const s=SC[cur];fcnChart(sv,{lab:ML,series:[{d:s.d,c:'var(--s1)',w:3.5}],lv:[[S0,'var(--ko)','KO 100% $406'],[K,'var(--k)','履約價 80% $325'],[KI,'var(--ki)','KI 70% $284','ki']],lo:200,hi:450,ticks:[250,300,350,400,450],fmt:v=>'$'+v,mark:s.mark,end:s.end,after:s.after,koShade:cur===0?S0:null,koFrom:4},a)}
+function show(a){const s=SC[cur];q('p1-txt').textContent=s.txt;q('p1-num').innerHTML=`<span class="${s.v>=0?'up':'down'}">${usd(s.v)}</span><small>${s.v>=0?'+':'−'}${Math.abs(Math.round(s.v/P*100))}%</small>`;q('p1-res').className='result '+(s.v>=0?'good':'bad');draw(a)}
+tabs(q('p1-tabs'),SC.map(s=>s.b),i=>{cur=i;show(true)});
+new ResizeObserver(()=>draw(false)).observe(sv);show(true);
+}
+
+/* ---------- Part 2 (example) ---------- */
+{
+const p={nm:['台積電','輝達','美光'],w:2,cpn:26,m:4,ko:100,k:80,ki:70},P=100000,cp=m=>P*p.cpn/100*m/12;
+const S=[{d:[[100,102,97,95],[100,94,103,98],[100,88,95,101]],ko:3},{d:[[100,95,92,96,99],[100,91,86,90,95],[100,86,66,70,76]]},{d:[[100,95,90,88,86],[100,92,87,85,83],[100,86,76,68,64]]}];
+const COL=['var(--s1)','var(--s2)','var(--s3)'],ml=n=>Array.from({length:n},(_,i)=>i===0?'期初':i+' 個月');
+q('p2-terms').innerHTML=`<div><span>年化票息（範例）</span><b>${p.cpn}%</b></div><div><span>天期</span><b>${p.m} 個月</b></div><div><span class="ko">KO（記憶式）</span><b>${p.ko}%</b></div><div><span><span class="k">履約價</span>／<span class="ki">KI</span></span><b>${p.k}%／${p.ki}%</b></div>`;
+let cur=0;
+function scen(){
+ const s=S[cur],n=s.d[0].length,wn=p.nm[p.w];
+ if(cur===0){const m=s.ko,hit=s.d.map(r=>r.findIndex((v,i)=>i>0&&v>=p.ko));
+  return{lab:ml(p.m+1),d:s.d,memo:1,after:{i:m,t:'商品已提前結束'},marks:hit.map((i,j)=>({i,v:s.d[j][i],c:COL[j],t:`${p.nm[j]} ✓ 記住`})),
+  txt:`記憶式 KO 不用三檔同一天達標：${p.nm[0]}第 ${hit[0]} 個月、${p.nm[1]}第 ${hit[1]} 個月、${p.nm[2]}第 ${hit[2]} 個月各自碰到 KO ${p.ko}%，就被「記住」。第 ${m} 個月三檔都被記住，商品提前結束（即使當天台積電、輝達已回落也算）。拿回本金，加上 ${m} 個月利息。`,v:cp(m)}}
+ const r=s.d[p.w],f=r[n-1];
+ if(cur===1){const li=r.indexOf(Math.min(...r));return{lab:ml(n),d:s.d,mark:{i:li,v:r[li],c:'var(--ki)',t:'期間跌破不算',hollow:true,below:true},end:{i:n-1,v:f,c:'var(--ko)',t:`到期 ${f}%`},txt:`期間最差的${wn}曾跌到 ${Math.min(...r)}%、跌破 KI，但 KI 只看到期日。到期${wn}回到 ${f}%，在 KI ${p.ki}% 之上：拿回全部本金，加上 ${p.m} 個月利息。`,v:cp(p.m)}}
+ const net=cp(p.m)+P*f/p.k-P;
+ return{lab:ml(n),d:s.d,end:{i:n-1,v:f,c:'var(--ki)',t:`到期 ${f}%`,below:true},txt:`到期最差的${wn}只剩 ${f}%，跌破 KI ${p.ki}%。你用履約價（期初價的 ${p.k}%）接下${wn}，股票市值約本金的 ${Math.round(f/p.k*100)}%；加上 ${p.m} 個月利息，合計仍虧損。`,v:net};
+}
+const sv=q('p2-sv');
+function draw(a){const s=scen(),worst=s.d[0].map((_,i)=>Math.min(...s.d.map(r=>r[i])));
+ fcnChart(sv,{lab:s.lab,series:s.memo?s.d.map((r,j)=>({d:r,c:COL[j],w:3.2})):[...s.d.map((r,j)=>({d:r,c:COL[j],w:1.8,op:.7})),{d:worst,c:'var(--ink)',w:4.5}],lv:[[p.ko,'var(--ko)','KO '+p.ko+'%'],[p.k,'var(--k)','履約價 '+p.k+'%'],[p.ki,'var(--ki)','KI '+p.ki+'%','ki']],lo:50,hi:110,ticks:[60,80,100],mark:s.mark,end:s.end,marks:s.marks,koShade:s.memo?p.ko:null,after:s.after},a)}
+function show(a){const s=scen();
+ q('p2-leg').innerHTML=p.nm.map((t,j)=>`<span><i style="background:${COL[j]}"></i>${t}</span>`).join('')+(s.memo?'<span>○ 碰到 KO、被記住的時間點</span>':'<span><i style="background:var(--ink);height:5px"></i>最差的那一檔</span>');
+ q('p2-txt').textContent=s.txt;q('p2-num').innerHTML=`<span class="${s.v>=0?'up':'down'}">${usd(s.v)}</span><small>約 ${s.v>=0?'+':'−'}${Math.abs(Math.round(s.v/P*100))}%，以 10 萬美元計</small>`;q('p2-res').className='result '+(s.v>=0?'good':'bad');draw(a)}
+tabs(q('p2-tabs'),['① 記憶式 KO：提前出場','② 跌破後回升：拿回本金','③ 到期跌破 KI：接股票'],i=>{cur=i;show(true)});
+new ResizeObserver(()=>draw(false)).observe(sv);show(true);
+}
+
+/* ---------- Part 3 ---------- */
+{
+const PY={c:26*4/12,k:80,ki:70},pf=x=>x>=PY.ki?PY.c:(x/PY.k*100-100+PY.c),ps=x=>x-100,X1=100+PY.c;
+function payDraw(){
+ const sv=q('p3-pay'),W=sv.clientWidth,H=sv.clientHeight;if(!W)return;
+ const L=W<560?44:56,R=W-14,T=14,B=H-34,x0=40,x1=125,y0=-60,y1=30,X=x=>L+(x-x0)/(x1-x0)*(R-L),Y=y=>T+(y1-y)/(y1-y0)*(B-T),cur=+q('p3-px').value,sm=W<520;
+ let s=`<rect x="${L}" y="${T}" width="${X(PY.ki)-L}" height="${B-T}" fill="var(--kibg)"/><rect x="${X(PY.ki)}" y="${T}" width="${X(X1)-X(PY.ki)}" height="${B-T}" fill="var(--kobg)"/>`;
+ [-60,-40,-20,0,20].forEach(v=>s+=`<line x1="${L}" x2="${R}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v?'var(--line)':'var(--sub)'}"/><text class="ax" x="${L-8}" y="${Y(v)+4}" text-anchor="end">${v>0?'+':''}${v}%</text>`);
+ [40,60,80,100,120].forEach(v=>s+=`<text class="ax" x="${X(v)}" y="${H-12}" text-anchor="middle">${v}%</text>`);
+ const top=T+18;
+ s+=`<text class="lv" x="${(X(PY.ki)+X(X1))/2}" y="${top}" text-anchor="middle" fill="var(--ko)">${sm?'FCN 較好':'FCN 表現較好'}</text><text class="lv" x="${(X(X1)+R)/2}" y="${top}" text-anchor="middle" fill="var(--sub)">${sm?'股票':'股票賺更多'}</text><text class="lv" x="${(L+X(PY.ki))/2}" y="${top}" text-anchor="middle" fill="var(--ki)">${sm?'都虧':'兩者都虧'}</text>`;
+ s+=`<line x1="${X(PY.ki)}" x2="${X(PY.ki)}" y1="${T}" y2="${B}" stroke="var(--ki)" stroke-width="2" stroke-dasharray="6 5"/><text class="lv" x="${X(PY.ki)+6}" y="${B-8}" fill="var(--ki)">KI ${PY.ki}%</text><line x1="${X(100)}" x2="${X(100)}" y1="${T}" y2="${B}" stroke="var(--sub)" stroke-width="1.5" stroke-dasharray="3 4"/><text class="lv" x="${X(100)-6}" y="${B-8}" text-anchor="end" fill="var(--sub)">期初</text>`;
+ s+=`<polyline fill="none" stroke="var(--sub)" stroke-width="2.5" points="${X(x0)},${Y(ps(x0))} ${X(x1)},${Y(ps(x1))}"/>`;
+ s+=`<polyline fill="none" stroke="var(--brand)" stroke-width="4.5" points="${X(x0)},${Y(pf(x0))} ${X(PY.ki-.01)},${Y(pf(PY.ki-.01))}"/><polyline fill="none" stroke="var(--brand)" stroke-width="4.5" points="${X(PY.ki)},${Y(PY.c)} ${X(x1)},${Y(PY.c)}"/><line x1="${X(PY.ki)}" x2="${X(PY.ki)}" y1="${Y(PY.c)}" y2="${Y(pf(PY.ki-.01))}" stroke="var(--brand)" stroke-width="2" stroke-dasharray="2 3"/>`;
+ s+=`<text class="lv" x="${X(PY.ki)-8}" y="${(Y(PY.c)+Y(pf(PY.ki-.01)))/2}" text-anchor="end" fill="var(--ki)">懸崖</text><text class="lv" x="${X(80)}" y="${Y(PY.c)-10}" text-anchor="middle" fill="var(--brand)">利息上限 約 +${Math.round(PY.c)}%</text>`;
+ s+=`<circle cx="${X(cur)}" cy="${Y(ps(cur))}" r="6" fill="var(--sub)"/><circle cx="${X(cur)}" cy="${Y(pf(cur))}" r="7" fill="var(--brand)"/>`;
+ sv.innerHTML=s;
+}
+function payCalc(){const x=+q('p3-px').value,a=pf(x),b=ps(x),f=v=>{v=Math.round(v);return(v>0?'+':v<0?'−':'')+Math.abs(v)+'%'};
+ q('p3-pv').textContent=x+'%';q('p3-pf').textContent=f(a);q('p3-pf').className=a>=0?'up':'down';q('p3-ps').textContent=f(b);q('p3-ps').className=b>=0?'up':'down';
+ q('p3-pw').textContent=x>X1?`股價漲超過約 ${Math.round(X1)}%：直接買股票賺更多，FCN 最多只拿到利息（實際上漲到 KO 線就會提前結束）。`:x>=100?'股價小漲：FCN 的利息仍比股票漲幅多。':x>=PY.ki?'股價持平或下跌、但守住 KI：FCN 仍拿回本金加利息，這是 FCN 最大的優點。':'跌破 KI：FCN 要用履約價接股票，出現虧損；因為接股價格較低、又有利息，虧得比直接買股票少。';payDraw()}
+q('p3-px').addEventListener('input',payCalc);new ResizeObserver(()=>payDraw()).observe(q('p3-pay'));payCalc();
+
+const PX={"dates":["10/01","10/02","10/05","10/06","10/07","10/08","10/09","10/12","10/13","10/14","10/15","10/16","10/19","10/20","10/21","10/22","10/23","10/26","10/27","10/28","10/29","10/30","11/02","11/03","11/04","11/05","11/06","11/09","11/10","11/11","11/12","11/13","11/16","11/17","11/18","11/19","11/20","11/23","11/24","11/25","11/27","11/30","12/01","12/02","12/03","12/04","12/07","12/08","12/09","12/10","12/11","12/14","12/15","12/16","12/17","12/18"],"TSM":[459.2,472.78,485.8,482.3,472.2,457.99,453.31,444.35,445.12,430.0,422.25,412.61,420.22,425.08,431.89,412.35,418.51,424.37,436.87,439.51,431.81,406.13,398.63,404.8,395.75,353.1,375.44,388.62,396.48,413.35,405.49,398.73,373.45,359.69,362.62,352.09,318.71,363.6,349.2,342.34,353.34,365.37,378.32,370.61,376.05,358.41,340.8,337.64,341.43,324.26,330.97,323.2,317.41,333.4,357.07,355.06],"NVDA":[230.86,233.95,238.9,239.24,237.47,230.48,229.28,226.32,228.52,221.3,217.23,214.13,217.09,216.47,221.97,212.21,210.96,216.0,217.94,215.38,213.66,204.64,202.06,206.69,200.13,181.6,186.64,178.67,168.89,173.73,166.19,162.85,156.14,155.46,150.96,145.98,125.53,165.05,155.38,149.3,150.49,152.55,156.67,151.72,150.57,138.81,130.87,129.86,132.82,125.57,127.53,123.62,119.22,123.28,137.77,141.22],"META":[725.93,728.08,741.9,738.88,721.31,720.89,718.67,742.96,762.5,737.54,736.72,709.33,705.44,694.25,697.52,648.85,642.62,630.56,620.19,612.49,624.52,614.99,606.73,621.03,630.0,605.08,610.15,641.37,641.39,628.77,623.61,641.69,626.41,618.87,616.38,596.22,560.84,597.6,589.82,609.89,628.96,633.47,647.97,646.3,627.51,625.7,650.6,660.62,651.17,649.34,687.34,659.14,657.72,677.91,703.8,712.46],"AMD":[615.73,633.91,631.75,649.42,645.86,620.68,608.1,594.24,605.53,570.82,562.23,528.75,538.05,534.74,552.72,507.93,516.79,531.28,560.26,578.44,566.42,504.8,466.84,483.9,488.78,404.4,449.04,508.58,515.21,552.9,585.3,534.06,504.28,503.41,530.14,489.19,424.39,453.46,413.27,406.03,424.54,427.78,463.7,457.75,490.43,451.14,428.69,418.96,437.85,407.45,420.28,408.5,415.79,454.45,507.18,512.84],"MU":[1097.39,1074.89,1063.96,1045.56,1088.0,1035.84,1029.0,989.04,953.19,914.13,931.24,878.84,904.9,896.07,913.67,856.49,877.55,903.7,928.76,983.23,934.27,884.74,833.59,855.1,795.23,656.39,690.0,733.15,725.11,811.3,798.44,778.31,719.02,712.42,705.27,690.44,594.51,707.7,629.79,601.25,646.95,690.46,731.58,719.51,761.1,727.08,678.12,665.15,739.08,709.77,756.75,739.65,743.26,801.79,859.81,806.37]};
+const ix=d=>PX.dates.indexOf(d),LV=[[100,'var(--ko)','KO 100%'],[80,'var(--k)','履約價 80%'],[70,'var(--ki)','KI 70%','ki']];
+const NM={TSM:'台積電',NVDA:'輝達',META:'META',AMD:'AMD',MU:'美光'},CL={TSM:'var(--s1)',NVDA:'var(--s2)',META:'#7a8796',AMD:'var(--s3)',MU:'#c0398b'};
+function ex(syms,from,o){const i0=ix(from),lab=PX.dates.slice(i0),ser=syms.map(k=>({k,d:PX[k].slice(i0).map(v=>Math.round(v/PX[k][i0]*1000)/10)}));
+ const all=ser.flatMap(r=>r.d),lo=Math.min(50,Math.floor((Math.min(...all)-6)/10)*10),hi=Math.max(110,Math.ceil((Math.max(...all)+6)/10)*10),t=[];for(let v=lo+10;v<=hi;v+=20)t.push(v);
+ const at=(k,d)=>ser.find(r=>r.k===k).d[ix(d)-i0];
+ const worst=syms.length>1&&o.worst?[{d:lab.map((_,i)=>Math.min(...ser.map(r=>r.d[i]))),c:'var(--ink)',w:4}]:[];
+ return{lab,lv:LV,lo,hi,ticks:t,series:[...ser.map(r=>({d:r.d,c:CL[r.k],w:syms.length>1?(o.worst?1.8:2.6):3.4,op:o.worst?.75:1})),...worst],lock:o.lock?ix(o.lock)-i0:null,
+  marks:(o.marks||[]).map(([k,d,t,c,below])=>({i:ix(d)-i0,v:at(k,d),c:c||CL[k],t,below})),legend:syms.map(k=>NM[k])};}
+const RE=[
+ {h:'① 第 1 個月內碰到 KO，不算',p:'台積電以 10/30 為期初，11/11 漲到 102%，但還在第 1 個月內，不觀察 KO。之後一路跌到 78%，12/18 在 87%。',a:'KO 要過了第 1 個月才開始算，不能看到一漲就以為會提前出場。',
+  o:ex(['TSM'],'10/30',{lock:'11/30',marks:[['TSM','11/11','11/11 102%，不算','var(--sub)'],['TSM','12/15','12/15 78%','var(--k)']]})},
+ {h:'② 最差那一檔，可能跌得很深',p:'台積電、輝達、META 以 10/1 為期初。輝達一路從 100% 跌到 12/15 的 52%，遠低於 KI 70%；12/18 在 61%。',a:'這組 4 個月期的商品，若輝達到期仍低於 70%，就要用履約價接輝達。',
+  o:ex(['TSM','NVDA','META'],'10/01',{worst:1,marks:[['NVDA','12/15','輝達 52%','var(--ki)',1]]})},
+ {h:'③ 同產業，常在同一天一起大跌',p:'台積電、輝達、美光以 10/30 為期初。11/20 同一天，輝達跌到 61%、美光 67%、台積電 78%。',a:'三檔都在 AI 供應鏈上，分散效果有限。',
+  o:ex(['TSM','NVDA','MU'],'10/30',{marks:[['NVDA','11/20','11/20 一起跌','var(--ki)',1]]})},
+ {h:'④ 記憶式 KO：一檔一檔記住',p:'台積電、AMD、META 以 10/30 為期初。第 1 個月後，META 在 11/30 站上 100%、AMD 在 12/17 站上 100%，都被記住；台積電還沒碰到，所以商品繼續。',a:'記憶式不用三檔同一天達標，但最後一檔沒碰到前，商品不會結束。',
+  o:ex(['TSM','AMD','META'],'10/30',{lock:'11/30',marks:[['META','11/30','META ✓'],['AMD','12/17','AMD ✓']]})},
+ {h:'⑤ 股價大漲，也只拿利息',p:'AMD 以 10/30 為期初，兩週內漲到 116%，接著兩週內又跌回 80%。',a:'FCN 的獲利上限就是利息；看好大漲的人，直接買股票更適合。高波動也代表跌破 KI 的機會較高。',
+  o:ex(['AMD'],'10/30',{marks:[['AMD','11/12','116%','var(--s3)'],['AMD','11/25','80%','var(--k)',1]]})},
+ {h:'⑥ 期間跌破 KI，到期前又回來',p:'美光以 10/1 為期初，11/20 跌到 54%，12/18 回到 73%，已回到 KI 70% 之上。',a:'只看到期日的歐式 KI，期間跌破不算；如果是期間每天都看的美式 KI，這時已經觸發。購買前要確認是哪一種。',
+  o:ex(['MU'],'10/01',{marks:[['MU','11/20','11/20 54%','var(--ki)',1],['MU','12/18','73%','var(--ko)']]})}];
+q('real').innerHTML=RE.map((k,i)=>`<div class="box key" style="margin-top:14px"><div><h3>${k.h}</h3><p>${k.p}</p><p class="ans"><b>重點：</b>${k.a}</p></div><div><div class="fig sm"><svg data-i="${i}" role="img" aria-label="${k.h}"></svg></div><div class="legend">${k.o.legend.map((t,j)=>`<span><i style="background:${k.o.series[j].c}"></i>${t}</span>`).join('')}${k.o.series.length>k.o.legend.length?'<span><i style="background:var(--ink);height:4px"></i>最差的那一檔</span>':''}</div></div></div>`).join('');
+const ro=new ResizeObserver(es=>es.forEach(e=>fcnChart(e.target,RE[+e.target.dataset.i].o,false)));document.querySelectorAll('#real svg').forEach(v=>ro.observe(v));
+
+const CK=['這筆錢在到期前都用不到（不需要中途贖回）。','連結的任何一檔股票交到我手上，我都願意持有。','就算本金虧損 30% 以上，我的生活也不受影響。','我明白股價大漲時，我最多只賺到利息。','我能接受美元匯率變動，以及發行機構的信用風險。'];
+q('p3-chk').innerHTML=CK.map(t=>`<li><label><input type="checkbox">${t}</label></li>`).join('');
+function chk(){const n=[...document.querySelectorAll('#p3-chk input')].filter(x=>x.checked).length,all=n===CK.length;
+ q('p3-res').className='result '+(all?'good':'');q('p3-rt').textContent=all?'五項都符合：FCN 的主要風險你都能接受，可以和理專進一步比較商品條件。':'還有項目沒打勾。沒打勾的那一點，正是 FCN 可能發生的情況，建議先和理專談清楚。';
+ q('p3-rn').innerHTML=`<span class="${all?'up':''}">${n}／${CK.length}</span><small>已符合</small>`}
+q('p3-chk').addEventListener('change',chk);chk();
+const F=[['期間跌破 KI，會馬上虧錢嗎？','若是只看到期日的歐式 KI，不會馬上虧損，到期回到 KI 之上就能拿回本金。但期間的帳面市值會下降，這時中途贖回通常會虧損。'],
+['利息會因為股價下跌而減少嗎？','不會。FCN 的利息是固定的，不論股價漲跌，都照約定領到提前出場或到期為止。已經領的利息也不會被收回。'],
+['接到股票之後怎麼辦？','股票會撥入你的證券帳戶，可以繼續持有等反彈，也可以賣出。建議事先想好：接到哪一檔，你願意放多久。'],
+['提前出場是好事還是壞事？','本金和利息都拿回來，是好的結果；但之後就沒有利息了，要重新找投資，當時的利率不一定一樣高。'],
+['可以中途贖回嗎？','可以申請，但價格依當時市場決定，通常低於本金。請用到期前用不到的錢投資。']];
+q('p3-faq').innerHTML=F.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+}
+
+/* nav highlight */
+{const links=[...document.querySelectorAll('nav.toc a')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+ const io=new IntersectionObserver(()=>{let k=0;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<120)k=i});links.forEach((a,i)=>a.classList.toggle('on',i===k))},{threshold:[0,1]});
+ const upd=()=>{let k=0;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<120)k=i});links.forEach((a,i)=>a.classList.toggle('on',i===k))};
+ addEventListener('scroll',upd,{passive:true});upd();}
+</script>
+</body>
+</html>
